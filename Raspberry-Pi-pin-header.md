@@ -1,0 +1,1 @@
+![Raspberry Pi GPIO pin-out for Pi1 Rev. 2](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/09/Raspberry-Pi-GPIO-Layout-Revision-2.png)
